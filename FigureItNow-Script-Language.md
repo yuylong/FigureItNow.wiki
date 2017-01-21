@@ -1,0 +1,2 @@
+# Basic Concepts
+FigureItNow is driven by a predefined script language. The style of the script language is like C programming language. If you have some basic knowledge or experience with some other advanced programming language, you are able to write the beautiful script code in FigureItNow in a very little time.
