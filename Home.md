@@ -7,4 +7,4 @@ The figure generation by FigureItNow is driven by a predefined script language. 
 
 ***
 
-* FigureItNow Script Language Introduction
+* [FigureItNow Script Language Introduction](https://github.com/yuylong/FigureItNow/wiki/FigureItNow-Script-Language)
