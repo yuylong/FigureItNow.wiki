@@ -12,8 +12,22 @@ _**Function Definitions**_: declare and define functions with a keyword `func`. 
 
 _**Branch Statements**_: control the actions of the script under different conditions. FIN-script introduces a C-like style branch statement, and uses `if`, `elif`, and `else` as the corresponding keywords.
 
-_**Loop Statements**_: describe the statements that need to run repeatedly. Also like a C code, FIN-script provides two kinds of loop statements, i.e. `for` loop and `while` loop.
+_**Loop Statements**_: describe the statements that need to run repeatedly. Also like a C code, FIN-script provides two kinds of loop statements, i.e. `for` statement and `while` statement.
 
-_**Labels**_:
+_**Labels**_: give a mark on the code, and have no effect on figuring. The label can be used as a destination of `goto` statements.
 
-_**Flow Control Statements**_:
+_**Flow Control Statements**_: change the execution order of the code, such as `goto` statement to jump to a certain destination, `break` statement to jump out the current loop, `continue` statement to jump to the next loop step, and `return` statement to jump out the current function, and so on.
+
+## An example
+
+We start our description from a vivid example. Below is a FIN-script example to draw a parabola.
+
+```C
+func myParabola (x, a, b, c) {
+    return (a * x ^ 2 + b * x + c);
+}
+var cnstA = 0.5, cnstB = 0, cnstC = -1
+axis ();
+plot_function (-10, 10, "myParabola", cnstA, cnstB, cnstC);
+```
+
