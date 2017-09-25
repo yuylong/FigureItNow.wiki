@@ -4,16 +4,16 @@ FigureItNow is driven by a predefined C-sytled script language. If you have some
 
 The FigureItNow script code consists of **statements**. A statement is the execution unit of the whole script program, and during the runtime, FigureItNow will execute all the statements of the given script program one by one. Some kinds of statements, such as branch statements, have sub-statements, which form recursive structures as if the recursive structure in C and other advanced programming language. We have seven types of statements defined in FigureItNow script language, which are
 
-Expressional Statements: are the statements which take the acture actions on FigureItNow, such do the compute, execute commands, and draw figures. These statements are presented as an arithmetic express or a function invocation.
+_**Expressional Statements**_: are the statements which express the figuring actions on FigureItNow, such do the compute, execute commands, and draw figures. These statements are presented as an arithmetic express or a function invocation.
 
-Variable Definitions: are the variable declarations and definitions leading with a keyword 'var'. All the variables cannot be used until the corresponding variable definition.
+_**Variable Definitions**_: are the variable declarations and definitions leading with a keyword `var`. All the variables cannot be used until the corresponding variable definitions.
 
-Function Definition:
+_**Function Definitions**_: declare and define functions with a keyword `func`. The same as variables, a function cannot be invoked until the corresponding function definition.
 
-Branch Statement:
+_**Branch Statements**_: control the actions of the script under different conditions. FIN-script introduces a C-like style branch statement, and uses `if`, `elif`, and `else` as the corresponding keywords.
 
-Loop Statement:
+_**Loop Statement**_:
 
-Label:
+_**Label**_:
 
-Flow Control Statement:
+_**Flow Control Statement*__:
