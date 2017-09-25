@@ -1,10 +1,10 @@
 # Basic Concepts
 
-FigureItNow is driven by a predefined C-sytled script language. If you have some basic knowledge or experience with some other advanced programming language, you can easily master this script language and create incredible script code in FigureItNow.
+FigureItNow is driven by a predefined C-styled script language. If you have some basic knowledge or experience with some other advanced programming language, you can easily master this script language and create incredible script code in FigureItNow.
 
 The FigureItNow script (_FIN-Script_) code consists of **statements**. A statement is the execution unit of the whole script program, and during the runtime, FigureItNow will execute all the statements of the given script program one by one. Some kinds of statements, such as branch statements, have sub-statements, which form recursive structures as if the recursive structure in C and other advanced programming language. We have seven types of statements defined in FigureItNow script language, which are
 
-_**Expressional Statements**_: are the statements which express the figuring actions on FigureItNow, such do the compute, execute commands, and draw figures. These statements are presented as an arithmetic express or a function invocation.
+_**Expression Statements**_: are the statements which express the figuring actions on FigureItNow, such do the compute, execute commands, and draw figures. These statements are presented as an arithmetic express or a function invocation.
 
 _**Variable Definitions**_: are the variable declarations and definitions leading with a keyword `var`. All the variables cannot be used until the corresponding variable definitions.
 
@@ -31,3 +31,8 @@ axis ();
 plot_function (-10, 10, "myParabola", cnstA, cnstB, cnstC);
 ```
 
+This example consists four statements. The first statement defines a function of to compute quadratic polynomial with given variable and parameters. The second statement defines three variables, and gives their initial values. The third and forth statements are expression statements to describe figuring actions, which draw a 2D axis and a parabola according to the quadratic polynomial and parameters we defined in the first and second statements.
+
+FigureItNow executes of the script along with its statements in order. In this example, for the first two statements, FigureItNow records the functions and variables in the memory for further invocation. And for the last two statements, FigureItNow takes the certain actions according the expressions and the function implements.
+
+In the rest of this document, the detailed information of each elements in the FIN-script will be explained. We will start from the variable and expression, and then we comes to the branch, loop and flow control. Base on those knowledge about the structural programming with FIN-script, we will investigate the topic on function. We will show you how to build up your own functions to construct a beautiful code, and introduce every internal functions with native implementations in FigureItNow.
