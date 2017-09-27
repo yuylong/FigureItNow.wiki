@@ -36,3 +36,22 @@ This example consists four statements. The first statement defines a function of
 FigureItNow executes of the script along with its statements in order. In this example, for the first two statements, FigureItNow records the functions and variables in the memory for further invocation. And for the last two statements, FigureItNow takes the certain actions according the expressions and the function implements.
 
 In the rest of this document, the detailed information of each elements in the FIN-script will be explained. We will start from the variable and expression, and then we come to the branch, loop and flow control. Base on those knowledge about the structural programming with FIN-script, we will investigate the topic on function. We will show you how to build up your own functions to construct a beautiful code, and introduce every internal functions with native implementations in FigureItNow.
+
+# Variable and Expression
+
+This section gives a definitive guide to variable and expression, which form both the foundation of FIN-script.
+
+## Variable and immediate data
+
+Five data type is employed in FIN-script, which are
+
+* _**Null**_ is default value of variable without an initialization.
+
+* _**Numerical Value**_ represents a real number. The immediate data can be written in a form of an integer (_such as `1`, `200`, and `-55`_), a decimal fraction (_such as `1.2` and `0.3`_), or a scientific notation (_suach as `3.14e+3` and `6.28e-2`_). FIN-script uses 64-bit double-precised float number to store a numerical value.
+
+* _**String**_ represents a text of characters. The immediate data is wrapped in a pair of double quotation marks, such as `"hello world!"` and `"Figure 1"`.
+
+* _**Image**_
+
+* _**Array**_
+
