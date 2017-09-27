@@ -43,7 +43,7 @@ This section gives a definitive guide to variable and expression, which form bot
 
 ## Variable and immediate data
 
-Five data type is employed in FIN-script, which are
+Five data types are employed in FIN-script, which are
 
 * _**Null**_ is default value of variable without an initialization. No immediate data form is available in FIN-script.
 
@@ -54,4 +54,12 @@ Five data type is employed in FIN-script, which are
 * _**Image**_ represents a pixel-mapped image loaded from an image file. No immediate data form is available in FIN-script, but you can load an image use internal function `load_image` (which will be introduced later).
 
 * _**Array**_ aggregates multiple variables into one. Many complex data structure is represented in FIN-script using an array variable, such as a vector (a one-dimension array of numerical values), a matrix (an array of arrays of numerical values with a same size), a color (an array of three or four numerical values), and so on. No immediate data form is available in FIN-script, but you can construct an array with some internal function such as `array`, `matrix`, `color`, and so on.
+
+In addition to immediate data, you can declare and define as many variable as you need in your own script code. The keyword `var` is used to declare a variable. Three possible forms can be used in FIN-script.
+
+```
+var a;
+var b = 0;
+var c = 3.14, d = 6.28e-4, e = "hello world";
+```
 
