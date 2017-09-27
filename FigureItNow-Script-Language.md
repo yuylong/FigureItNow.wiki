@@ -45,13 +45,13 @@ This section gives a definitive guide to variable and expression, which form bot
 
 Five data type is employed in FIN-script, which are
 
-* _**Null**_ is default value of variable without an initialization.
+* _**Null**_ is default value of variable without an initialization. No immediate data form is available in FIN-script.
 
 * _**Numerical Value**_ represents a real number. The immediate data can be written in a form of an integer (_such as `1`, `200`, and `-55`_), a decimal fraction (_such as `1.2` and `0.3`_), or a scientific notation (_suach as `3.14e+3` and `6.28e-2`_). FIN-script uses 64-bit double-precised float number to store a numerical value.
 
 * _**String**_ represents a text of characters. The immediate data is wrapped in a pair of double quotation marks, such as `"hello world!"` and `"Figure 1"`.
 
-* _**Image**_
+* _**Image**_ represents a pixel-mapped image loaded from an image file. No immediate data form is available in FIN-script, but you can load an image use internal function `load_image` (which will be introduced later).
 
-* _**Array**_
+* _**Array**_ aggregates multiple variables into one. Many complex data structure is represented in FIN-script using an array variable, such as a vector (a one-dimension array of numerical values), a matrix (an array of arrays of numerical values with a same size), a color (an array of three or four numerical values), and so on. No immediate data form is available in FIN-script, but you can construct an array with some internal function such as `array`, `matrix`, `color`, and so on.
 
