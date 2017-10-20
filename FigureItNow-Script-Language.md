@@ -63,3 +63,18 @@ var b = 0;
 var c = 3.14, d = "hello world", e = (c + 1) * 2;
 ```
 
+## Expression
+
+Expression represents the computation and command in FIN-script.
+
+# Flow control
+
+Flow control statements change the execution order of FIN-script. You can use these statements to run different code paths under different conditions.
+
+# Function
+
+Function (_also referred as Sub-program_) is a program blocks that performs a certain functionality. 
+
+# Internal Constants and Functions
+
+FIN-script introduce many internal constants and functions to support the basic requirement to draw mathematical figures.
