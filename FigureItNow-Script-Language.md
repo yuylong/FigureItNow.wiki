@@ -65,7 +65,9 @@ var c = 3.14, d = "hello world", e = (c + 1) * 2;
 
 ## Expression
 
-Expression represents the computation and command in FIN-script.
+An expression is an immediate data, a variable, a mathematical formula, a function invocation, or a combination of the former, which represents the computation, operation or command in FIN-script.
+
+A mathematical formula connects immediate data and variables to presents a certain computation, which forms the foundation of computation in FIN-script. There are 30 operators implemented in FigureItNow, which is listed below.
 
 # Flow control
 
