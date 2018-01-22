@@ -69,9 +69,15 @@ An expression is an immediate data, a variable, a mathematical formula, a functi
 
 A mathematical formula connects immediate data and variables to presents a certain computation, which forms the foundation of computation in FIN-script. There are 30 operators implemented in FigureItNow, which is listed below.
 
-| Operator | Syntax    | Description                              |
-|:--------:|:---------:|:-----------------------------------------|
-| +        | `E1 + E2` | Numerical adding or string concatenation |
+| Operator | Syntax    | Description                                           |
+|:--------:|:---------:|:------------------------------------------------------|
+| `+`      | `E1 + E2` | Numerical addition or string concatenation            |
+| `-`      | `E1 - E2` | Numerical subtraction                                 |
+| `+`      | `+E1`     | Keep numerical signature                              |
+| `-`      | `-E1`     | Reverse numerical signature                           |
+| `*`      | `E1 * E2` | Numerical multiplication                              |
+| `/`      | `E1 / E2` | Numerical division                                    |
+| `%`      | `E1 % E2` | Numerical modulo operation or arithmetical compliment |
 
 # Flow control
 
