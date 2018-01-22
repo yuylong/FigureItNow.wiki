@@ -69,6 +69,10 @@ An expression is an immediate data, a variable, a mathematical formula, a functi
 
 A mathematical formula connects immediate data and variables to presents a certain computation, which forms the foundation of computation in FIN-script. There are 30 operators implemented in FigureItNow, which is listed below.
 
+| Operator | Syntax    | Description                              |
+|:--------:|:---------:|:-----------------------------------------|
+| +        | `E1 + E2` | Numerical adding or string concatenation |
+
 # Flow control
 
 Flow control statements change the execution order of FIN-script. You can use these statements to run different code paths under different conditions.
