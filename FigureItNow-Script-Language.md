@@ -62,6 +62,7 @@ var a;
 var b = 0;
 var c = 3.14, d = "hello world", e = (c + 1) * 2;
 ```
+FigureItNow installs some frequently used constants which can be used directly without declaration, such as PI and e. A detailed list of internal constants is given in a separate section later in this document.
 
 ## Expression
 
@@ -91,7 +92,10 @@ Flow control statements change the execution order of FIN-script. You can use th
 
 # Function
 
-Function (_also referred as Sub-program_) is a program blocks that performs a certain functionality. 
+Function (_also referred as Sub-program_) is a program blocks that performs a certain functionality. Two kinds of functions are support, which are
+
+* __Internal predefined functions__, the functions can be used directly without any declaration; and
+* __User-defined functions__, the functions defined in FIN-script code by the coder.
 
 # Internal Constants and Functions
 
