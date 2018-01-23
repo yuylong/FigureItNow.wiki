@@ -26,7 +26,7 @@ We start our description from a vivid example. Below is a FIN-script example to 
 func myParabola (x, a, b, c) {
     return (a * x ^ 2 + b * x + c);
 }
-var cnstA = 0.5, cnstB = 0, cnstC = -1
+var cnstA = 0.5, cnstB = 0, cnstC = -1;
 axis ();
 plot_function (-10, 10, "myParabola", cnstA, cnstB, cnstC);
 ```
@@ -65,7 +65,13 @@ var c = 3.14, d = "hello world", e = (c + 1) * 2;
 
 ## Expression
 
-An expression is an immediate data, a variable, a mathematical formula, a function invocation, or a combination of the former, which represents the computation, operation or command in FIN-script.
+An expression is an immediate data, a variable, a mathematical formula, a function invocation, or a combination of the former, which represents the computation, operation or command in FIN-script. Some examples are given below.
+
+```C
+a + b * 2.0
+answer = 3 * cos (alpha) + ln (p)
+plot_function (-10, 10, "parabola", 1, 0, 0)
+```
 
 A mathematical formula connects immediate data and variables to presents a certain computation, which forms the foundation of computation in FIN-script. There are 30 operators implemented in FigureItNow, which is listed below.
 
