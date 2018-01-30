@@ -116,3 +116,31 @@ FIN-script allows user to define their own specific functions in script codes. E
 # Internal Constants and Functions
 
 FIN-script introduce many internal constants and functions to support the basic requirement to draw mathematical figures.
+
+## Internal constants
+
+| Constant | Value           | Description                                          |
+|:--------:|:---------------:|:-----------------------------------------------------|
+| `E`      | Approx. 2.71828 | Euler's number (Napier's constant)                   |
+| `PI`     | Approx. 3.14159 | The ratio of a circle's circumference to its diamete |
+
+## Internal functions
+
+### Figuring functions
+
+| Prototype               | Description                               |
+|:------------------------|:------------------------------------------|
+| `draw_dot (cx, cy)`     | Draw a dot at position (cx, cy)           |
+| `line (x1, y1, x2, y2)` | Draw a line between (x1, y1) and (x2, y2) |
+
+### Plotting functions
+
+### Configuration functions
+
+### mathematical computation
+
+### Matrix computation
+
+### String functions
+
+### Image processing
