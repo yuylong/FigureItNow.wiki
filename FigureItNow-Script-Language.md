@@ -97,6 +97,22 @@ Function (_also referred as Sub-program_) is a program blocks that performs a ce
 * __Internal predefined functions__, the functions can be used directly without any declaration; and
 * __User-defined functions__, the functions defined in FIN-script code by the coder.
 
+## Function invocation
+
+A function contains four elements in FIN-Script language, which are function name, arguments, function body, and returning value. The function name identifies a certain function, and the function body defines the processing details from the arguments to the returning value.
+
+Like other computer languages, you need to invoke a function to make it works. Both internal functions and user-defined functions share the same way of invocation, which syntax is `function_name (arg1, arg2, ...)`. Below are some examples.
+
+```C
+axis ();
+plot_parametric (-6 * PI,6 * PI,"parm_butterfly");
+wave = sin (x) + 1;
+```
+
+## Function definition
+
+FIN-script allows user to define their own specific functions in script codes. Each user-defined function must be defined before their invocations.
+
 # Internal Constants and Functions
 
 FIN-script introduce many internal constants and functions to support the basic requirement to draw mathematical figures.
