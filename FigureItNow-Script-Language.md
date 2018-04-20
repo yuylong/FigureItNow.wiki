@@ -88,7 +88,25 @@ A mathematical formula connects immediate data and variables to presents a certa
 
 # Flow control
 
-Flow control statements change the execution order of FIN-script. You can use these statements to run different code paths under different conditions.
+Flow control statements change the execution order of FIN-script. You can use these statements to run different code paths under different conditions. There are three categories in flow control statements, which are
+
+* __Branches__ run different piece of codes under different conditions;
+* __Loop__ runs a certain piece of code for multi-rounds; and
+* __Go-To__ forcely changes the next executing statement.
+
+## Branches
+
+FIN-script employs `if`, `elif`, and `else` keywords to express the branches, whose syntax format is defined as following.
+
+```C
+if ( condition1 ) {
+    statements1;
+} elif ( condition2 ) {
+    statements2;
+} else {
+    statements3;
+}
+```
 
 # Function
 
