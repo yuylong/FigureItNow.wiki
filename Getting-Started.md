@@ -86,7 +86,7 @@ one group of features; `examples/README.md` indexes them.
 | Area | What it gives you |
 | --- | --- |
 | Document tabs | One tab per open script (`Ctrl+N`, `Ctrl+O`, `Ctrl+S`; **File → Close** closes the current tab). |
-| Script editor | Syntax highlighting, undo/redo, cut/copy/paste. **Edit → Script Editor Properties** changes the editor font. |
+| Script editor | Syntax highlighting, undo/redo, cut/copy/paste, with the editor font taken from the built-in highlighter configuration. |
 | Figure panel | The rendered result of the last draw, shown in the same tab as its script. |
 | System function list dock | Every built-in, grouped by category. Selecting an entry shows its prototype and description; activating it inserts the prototype at the cursor. |
 | Compiler output dock | Warnings and errors, with script positions. |
@@ -144,7 +144,10 @@ application was started from.
 
 ## Next steps
 
+* [GUI Guide](GUI-Guide) — every menu, dock and configuration dialog explained
+* [Command Line](Command-Line) — batch rendering and the full option reference
 * [Script Language](Script-Language) — how programs are structured
 * [Language: Expressions and Operators](Language-Expressions-and-Operators) — operators and precedence
+* [Language: Variables and Types](Language-Variables-and-Types) — declarations, types and scope
 * [Built-in Functions](Builtin-Functions) — the complete function reference
 * [Built-in Constants](Builtin-Constants) — constants such as `PI` and `E`

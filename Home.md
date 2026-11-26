@@ -20,8 +20,11 @@ plot_parametric(-6 * PI, 6 * PI, "parm_butterfly");
 | Install the application and draw the first figure | [Getting Started](Getting-Started) |
 | Download the Windows installer | [Latest release](https://github.com/yuylong/FigureItNow/releases/latest) |
 | Build the application from source | [Getting Started § Build from source](Getting-Started#option-b-build-from-source) |
+| Learn the window, its menus and dialogs | [GUI Guide](GUI-Guide) |
+| Render scripts without opening a window | [Command Line](Command-Line) |
 | Learn the script language | [Script Language](Script-Language) |
 | Look up an operator or its precedence | [Language: Expressions and Operators](Language-Expressions-and-Operators) |
+| Look up a declared type, scope or truthiness rule | [Language: Variables and Types](Language-Variables-and-Types) |
 | Look up a built-in function | [Built-in Functions](Builtin-Functions) |
 | Look up `PI`, `E` or another constant | [Built-in Constants](Builtin-Constants) |
 | Find a runnable sample script | `examples/` in the [repository](https://github.com/yuylong/FigureItNow/tree/master/examples) |
@@ -42,8 +45,14 @@ plot_parametric(-6 * PI, 6 * PI, "parm_butterfly");
 | Page | Contents |
 | --- | --- |
 | [Getting Started](Getting-Started) | Install or build, draw the first figure, tour the window, export, console mode. |
+| [GUI Guide](GUI-Guide) | Every menu, shortcut, dock and dialog of the main window, plus export and language settings. |
+| [Command Line](Command-Line) | Batch rendering: `-c`, input files, output types, file naming, streams and recipes. |
 | [Script Language](Script-Language) | Program structure, the seven kinds of statement, differences from C. |
 | [Language: Expressions and Operators](Language-Expressions-and-Operators) | Literals, the complete 32-operator table with precedence, truthiness, assignment rules. |
+| [Language: Variables and Types](Language-Variables-and-Types) | `var` declarations, the five runtime types, scope, conversion and truthiness. |
+| [Language: Control Flow](Language-Control-Flow) | `if`/`elif`/`else`, `while`, `for`, labels and `goto`, `break`/`continue`/`return`/`exit`. |
+| [Language: Functions](Language-Functions) | Definitions, call order, reference parameters, extra arguments, return values, call stack. |
+| [Language: Arrays and Matrices](Language-Arrays-and-Matrices) | Building and indexing arrays, matrix shapes, copies versus references, the array/matrix functions. |
 | [Built-in Functions](Builtin-Functions) | Every built-in function with prototype and description, generated from the sources. |
 | [Built-in Constants](Builtin-Constants) | Every system variable and its value, generated from the sources. |
 | [FigureItNow Script Language](FigureItNow-Script-Language) | Legacy entry point kept for existing links. |

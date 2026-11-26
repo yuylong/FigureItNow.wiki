@@ -140,10 +140,12 @@ function (with an optional value) and `exit` ends the whole script.
 | Every built-in function, by category | [Built-in Functions](Builtin-Functions) |
 | `PI`, `E`, `NIL`, unit prefixes, 41 named constants | [Built-in Constants](Builtin-Constants) |
 | Build the program, draw the first figure, export it | [Getting Started](Getting-Started) |
-| **Variables and types** | *expanded into its own page in a later revision* |
-| **Control flow in depth** | *expanded into its own page in a later revision* |
-| **Functions, parameters and extra arguments** | *expanded into its own page in a later revision* |
-| **Arrays and matrices** | *expanded into its own page in a later revision* |
+| Variables, the runtime types, scope and conversion | [Language: Variables and Types](Language-Variables-and-Types) |
+| Branches, loops, labels and jumps in depth | [Language: Control Flow](Language-Control-Flow) |
+| Functions, parameters and extra arguments | [Language: Functions](Language-Functions) |
+| Arrays, vectors and matrices | [Language: Arrays and Matrices](Language-Arrays-and-Matrices) |
+| The window, the dialogs and the export commands | [GUI Guide](GUI-Guide) |
+| Headless rendering and its switches | [Command Line](Command-Line) |
 
 ## If you already know C
 
