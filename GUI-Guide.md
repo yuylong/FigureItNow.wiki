@@ -137,8 +137,10 @@ document:
 | Filling Brush | fill colour |
 | Text and Font | font family, font size, bold, italic, font colour |
 
-The arrow settings apply to figures that draw line segments (`line`, `polyline`, `line3d`); the font
-settings apply to `draw_text`, `draw_pinned_text`, the axis labels and the axis titles.
+The arrow settings apply to figures that draw line segments (`line` and `polyline`); `line3d` uses
+the border pen only. The font settings apply to `draw_text`, `draw_pinned_text`, the axis labels and
+the axis titles. Every field is also reachable from a script through `read_fig_config` /
+`write_fig_config`; see [Figure and Graph Configuration](Configuration-Files).
 
 ## Default Graph Configuration
 
@@ -152,7 +154,8 @@ behind every figure:
 | Transformation | `None`, `Rectangle` or `Affine`; Rectangle exposes an X/Y zoom; Affine exposes an ordered action list built from `Rotate`, `Scale` and `Translate` |
 
 The panel size also decides the size of a raster export and the page size of a PDF export, so set it
-before exporting if the default does not fit.
+before exporting if the default does not fit. Every field is also reachable from a script — see
+[Figure and Graph Configuration](Configuration-Files).
 
 Both dialogs apply immediately to every open document; they do not modify the saved `.fsc` files.
 

@@ -146,6 +146,8 @@ application was started from.
 
 * [GUI Guide](GUI-Guide) — every menu, dock and configuration dialog explained
 * [Command Line](Command-Line) — batch rendering and the full option reference
+* [Examples Cookbook](Examples-Cookbook) — runnable recipes for curves, data, matrices and 3D
+* [FAQ and Troubleshooting](FAQ-and-Troubleshooting) — common errors and empty figures
 * [Script Language](Script-Language) — how programs are structured
 * [Language: Expressions and Operators](Language-Expressions-and-Operators) — operators and precedence
 * [Language: Variables and Types](Language-Variables-and-Types) — declarations, types and scope

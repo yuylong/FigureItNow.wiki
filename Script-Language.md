@@ -146,6 +146,9 @@ function (with an optional value) and `exit` ends the whole script.
 | Arrays, vectors and matrices | [Language: Arrays and Matrices](Language-Arrays-and-Matrices) |
 | The window, the dialogs and the export commands | [GUI Guide](GUI-Guide) |
 | Headless rendering and its switches | [Command Line](Command-Line) |
+| Panel, colours, fonts and arrowheads in depth | [Figure and Graph Configuration](Configuration-Files) |
+| A runnable script for a concrete drawing task | [Examples Cookbook](Examples-Cookbook) |
+| Diagnose an error or an empty figure | [FAQ and Troubleshooting](FAQ-and-Troubleshooting) |
 
 ## If you already know C
 
@@ -174,3 +177,4 @@ FIN-script looks like C but differs in ways that matter:
 * [Language: Expressions and Operators](Language-Expressions-and-Operators)
 * [Built-in Functions](Builtin-Functions)
 * [Built-in Constants](Builtin-Constants)
+* [Examples Cookbook](Examples-Cookbook)

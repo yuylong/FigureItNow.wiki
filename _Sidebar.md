@@ -19,3 +19,10 @@
 
 * [Built-in Functions](Builtin-Functions)
 * [Built-in Constants](Builtin-Constants)
+* [Figure and Graph Configuration](Configuration-Files)
+
+**Guides and internals**
+
+* [Examples Cookbook](Examples-Cookbook)
+* [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+* [Architecture](Architecture)

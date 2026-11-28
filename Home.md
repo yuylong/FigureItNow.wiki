@@ -27,6 +27,9 @@ plot_parametric(-6 * PI, 6 * PI, "parm_butterfly");
 | Look up a declared type, scope or truthiness rule | [Language: Variables and Types](Language-Variables-and-Types) |
 | Look up a built-in function | [Built-in Functions](Builtin-Functions) |
 | Look up `PI`, `E` or another constant | [Built-in Constants](Builtin-Constants) |
+| Copy a recipe for a task (curves, data, matrices, 3D) | [Examples Cookbook](Examples-Cookbook) |
+| Change the panel size, colours, fonts or arrowheads | [Figure and Graph Configuration](Configuration-Files) |
+| Fix an error or an empty figure | [FAQ and Troubleshooting](FAQ-and-Troubleshooting) |
 | Find a runnable sample script | `examples/` in the [repository](https://github.com/yuylong/FigureItNow/tree/master/examples) |
 
 ## What FIN-script gives you
@@ -55,6 +58,10 @@ plot_parametric(-6 * PI, 6 * PI, "parm_butterfly");
 | [Language: Arrays and Matrices](Language-Arrays-and-Matrices) | Building and indexing arrays, matrix shapes, copies versus references, the array/matrix functions. |
 | [Built-in Functions](Builtin-Functions) | Every built-in function with prototype and description, generated from the sources. |
 | [Built-in Constants](Builtin-Constants) | Every system variable and its value, generated from the sources. |
+| [Figure and Graph Configuration](Configuration-Files) | Every figure and panel key, its default and value format, transforms, known limitations. |
+| [Examples Cookbook](Examples-Cookbook) | Task-oriented, runnable recipes and a tour of the ten shipped examples. |
+| [FAQ and Troubleshooting](FAQ-and-Troubleshooting) | Empty panels, every common message, export and console quirks, crash triggers. |
+| [Architecture](Architecture) | The lexer → parser → machine → figure → renderer pipeline and the extension points. |
 | [FigureItNow Script Language](FigureItNow-Script-Language) | Legacy entry point kept for existing links. |
 
 ## Project links
