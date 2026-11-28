@@ -274,6 +274,11 @@ the parser, and an `instantExecute()` branch to `finExecMachine`. Then extend
   (`-DFIN_GENERATE_VSCODE_CONFIG=OFF` skips it). Both files are generated and git-ignored.
 * Pushing a tag runs `.github/workflows/release-installer.yml`, which builds the Windows installer
   and attaches it to the GitHub release.
+* The same tag push runs `.github/workflows/sync-wiki.yml`, which regenerates `Builtin-Functions`
+  and `Builtin-Constants` from the tagged sources, validates the wiki and pushes the result. It
+  needs a `WIKI_SYNC_TOKEN` secret with write access to `<owner>/<repo>.wiki` and skips with a
+  notice when the secret is absent. It triggers on the tag, not on `release`, because a release
+  created with `GITHUB_TOKEN` does not start new workflow runs.
 
 ## Where to look next
 
