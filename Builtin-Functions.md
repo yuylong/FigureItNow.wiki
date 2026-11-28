@@ -46,8 +46,8 @@ Drawing primitives, colors and the figure/graph configuration accessors. Every c
 | `ellipse` | `ellipse (cx, cy, lr, sr[, rad])` | Draw an ellipse with center position, the radius in x and y coordinates, and optional the radian of slope. |
 | `draw_text` | `draw_text (text, cx, cy[, rad, sc])` | Draw text at given position on the panel. |
 | `draw_pinned_text` | `draw_pinned_text (text, cx, cy[, rad, sc])` | Draw pinned text at given position on the panel. |
-| `draw_image` | `draw_image (image, cx, cy[, rad, sx, sy])` | Draw an image at given position on the panel. A relative file path is resolved against the directory of the running script. |
-| `draw_pinned_image` | `draw_pinned_image (image, cx, cy[, rad, sx, sy])` | Draw a pinned image at given position on the panel. A relative file path is resolved against the directory of the running script. |
+| `draw_image` | `draw_image (image, cx, cy[, rad, sx, sy])` | Draw an image at the given position on the panel. The image is the value returned by load_image. |
+| `draw_pinned_image` | `draw_pinned_image (image, cx, cy[, rad, sx, sy])` | Draw a pinned image at the given position on the panel. A pinned image is scaled and rotated with the figure; the image is the value returned by load_image. |
 | `axis` | `axis (sx, sy, tx, ty, rx1, rx2, ry1, ry2)` | Add axis object with optional parameters. |
 | `line3d` | `line3d (x1, y1, z1, x2, y2, z2)` | Draw a 3D line between two points. |
 | `named_color` | `named_color (colorname)` | Return color value by name. |
