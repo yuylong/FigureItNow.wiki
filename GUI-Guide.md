@@ -133,7 +133,7 @@ document:
 
 | Group | Fields |
 | --- | --- |
-| Border Pen | border colour, dot size, start arrow type (`none`/`triangle`), start arrow size and angle, end arrow type, end arrow size and angle |
+| Border Pen | border colour, dot size (two decimals), start arrow type (`none`/`triangle`), start arrow size and angle, end arrow type, end arrow size and angle |
 | Filling Brush | fill colour |
 | Text and Font | font family, font size, bold, italic, font colour |
 

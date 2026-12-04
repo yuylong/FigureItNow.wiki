@@ -87,6 +87,7 @@ axis();                                  // axes use the black border pen
 ### Dots are squares, not circles
 
 `draw_dot(x, y)` draws a **square** whose side is `dot_size` and whose fill is `border_color`. The
+marker is never smaller than one pixel, so a fractional `dot_size` below `1` still shows. The
 round form is only used when the border pen has a round cap, and no built-in sets that cap style.
 For a circular marker of radius `r`, draw a tiny filled circle instead:
 
@@ -102,8 +103,9 @@ circle(2, 1, 0.08);
   disappears.
 * `axis()` labels use the same `font_*` settings.
 * A non-positive `font_size` is rejected by Qt (it prints `QFont::setPointSizeF: Point size <= 0`
-  and keeps the previous size); `dot_size` handles the same input very differently — see
-  [Crashes](#crashes-and-aborted-runs).
+  and keeps the previous size). A non-positive `dot_size` is rejected by the engine instead: the
+  script stops with `EC_INVALID_PARAM` — see
+  [Rejected values](Configuration-Files#values-that-are-rejected).
 
 ### A plotted curve is jagged or stops early
 
@@ -231,15 +233,12 @@ critical-level log line and terminates (`terminate called after throwing an inst
 
 | Trigger | Message |
 | --- | --- |
-| `write_fig_config("dot_size", v)` with `v <= 0` | `Dot size must be positive.` |
-| `write_fig_config("*_arrow_size", v)` with `v < 0` | `Arrow length cannot be negative.` |
-| `write_fig_config("*_color", v)` with a non-array `v` | `Color variable must be a numeric array.` |
-| `write_graph_config("rect_trans_zoom_x/y", v)` with `v <= 0` | `Axis zoom X must be positive` |
 | `read_graph_config("affine_trans_act_type")` or `affine_trans_act_arg` while `transform` is `affine` | `Variable type is already set.` |
 | `array_cut` / `vec_cut` called with something that is not an array | see issue [#25](https://github.com/yuylong/FigureItNow/issues/25) |
 
-Validate the value in the script before writing it, for example `if (size > 0) { … }`, or pass
-`abs(size)` where a non-negative value is needed.
+The `write_fig_config` / `write_graph_config` validation errors used to terminate the process as
+well. They are now reported as `EC_INVALID_PARAM` and only stop the current script — see
+[Rejected values](Configuration-Files#values-that-are-rejected).
 
 ## Messages are translated
 

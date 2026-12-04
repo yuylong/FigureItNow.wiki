@@ -76,7 +76,7 @@ Colours round-trip through 8 bits per channel: writing `0.5` and reading it back
 `0.500008`. Compare colours with a tolerance if you test them in a script.
 
 A colour that is not a numeric array (for example `"red"` instead of `named_color("red")`) is
-rejected with a fatal error — see [Values that abort the process](#values-that-abort-the-process).
+rejected with `EC_INVALID_PARAM` — see [Rejected values](#values-that-are-rejected).
 
 ## Figure keys
 
@@ -84,7 +84,7 @@ Defaults are those of a fresh container (the GUI dialog may change them before t
 
 | Key | Value | Default | Meaning |
 | --- | --- | --- | --- |
-| `dot_size` | number | `1` | Width of the border pen in pixels. It is the line thickness, the side of a `draw_dot()` marker, and the stroke width of arrowheads. Stored as a fractional width but read back as an integer (`0.5` reads as `1`). |
+| `dot_size` | number | `1` | Width of the border pen in pixels. It is the line thickness, the side of a `draw_dot()` marker, and the stroke width of arrowheads. Fractional values round-trip unchanged (`write_fig_config("dot_size", 0.4)` reads back as `0.4`). A `draw_dot()` marker is drawn at least one pixel wide so it stays visible. |
 | `border_color` | colour | black `{0,0,0,1}` | Border/stroke colour, and the fill colour of `draw_dot()` markers. |
 | `fill_color` | colour | transparent `{0,0,0,0}` | Fill of closed shapes (`rect`, `circle`, `ellipse`, `polygon`, …). Transparent means "outline only". |
 | `start_arrow_type` | string | `none` | `none` or `triangle`; any other text (including `TRIANGLE`) silently becomes `none`. |
@@ -223,18 +223,18 @@ by accident.
   write/read round-trip of the size/angle look like it was ignored.
 * **`render_level = "none"` reads back as `antialiasing`.**
 
-### Values that abort the process
+### Values that are rejected
 
-The write functions pass some values straight to setters that throw, and neither front end catches
-those exceptions: the message is printed and the process terminates (on Windows with exit code `3`)
-instead of skipping the file. Avoid these inputs, or validate them in the script first:
+`write_fig_config` and `write_graph_config` validate their input. An invalid value is reported as
+`EC_INVALID_PARAM` (a critical-level log line) and **stops the current script**; the process keeps
+running, so the remaining files in a console batch are still processed:
 
-| Call | Trigger |
-| --- | --- |
-| `write_fig_config("dot_size", v)` | `v <= 0` |
-| `write_fig_config("*_arrow_size", v)` | `v < 0` |
-| `write_fig_config("*_color", v)` | `v` is not a numeric array (a string such as `"red"` aborts; use `named_color`) |
-| `write_graph_config("rect_trans_zoom_x/y", v)` | `v <= 0` |
+| Call | Trigger | Message |
+| --- | --- | --- |
+| `write_fig_config("dot_size", v)` | `v <= 0` | `Dot size must be positive.` |
+| `write_fig_config("*_arrow_size", v)` | `v < 0` | `Arrow length cannot be negative.` |
+| `write_fig_config("*_color", v)` | `v` is not a numeric array (a string such as `"red"` is rejected; use `named_color`) | `Color variable must be a numeric array.` |
+| `write_graph_config("rect_trans_zoom_x/y", v)` | `v <= 0` | `Axis zoom X must be positive` |
 
 `unit_size`, `panel_width` and `panel_height` are **not** validated: `0` or a negative value is
 accepted and produces an unusable (empty or degenerate) panel rather than an error.
